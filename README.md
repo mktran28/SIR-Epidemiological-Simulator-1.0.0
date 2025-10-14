@@ -15,18 +15,18 @@ This project simulates the spread of an epidemic using the Susceptible – Infec
 **Interactive Interface**: The program includes a graphical user interface (GUI) to input parameters and display results.
 
 ## Walkthrough
-For a demonstration of the program's functionality, watch the walkthrough video: [walkthrough.mp4](#)
+For a demonstration of the program's functionality, watch the walkthrough video: [walkthrough.mp4](https://drive.google.com/file/d/16Z7kz-AlR71aEozhDqr3ePshJeN61CEY/view?usp=drive_link)
 
 In the walkthrough, the user tests a population of 100,000 people with a contact rate of 0.3 and a recovery rate of 0.1. After simulating the epidemic for 150 days, the user tests different strategies:
 
 1. **Reduce the contact rate** (Strategy 1): 
-   - **Impact**: The number of infections decreases, with the peak of infectious individuals significantly lower than the status quo. However, the epidemic lasts longer due to the slower spread of the disease.
+   **Impact**: The number of infections decreases, with the peak of infectious individuals significantly lower than the status quo. However, the epidemic lasts longer due to the slower spread of the disease.
    
 2. **Increase the recovery rate** (Strategy 2):
-   - **Impact**: The epidemic duration is shortened as people recover faster. There is a slight reduction in the number of infections, but the overall changes are less pronounced than with Strategy 1.
+   **Impact**: The epidemic duration is shortened as people recover faster. There is a slight reduction in the number of infections, but the overall changes are less pronounced than with Strategy 1.
 
 3. **Reduce the susceptible population** (Strategy 3):
-   - **Impact**: The total number of infections decreases, but the epidemic begins earlier and peaks sooner. When the susceptible population is reduced modestly, the changes are negligible, but larger reductions can significantly alter the epidemic timeline.
+   **Impact**: The total number of infections decreases, but the epidemic begins earlier and peaks sooner. When the susceptible population is reduced modestly, the changes are negligible, but larger reductions can significantly alter the epidemic timeline.
 
 The walkthrough illustrates how these strategies affect the spread of the disease and provides insights into which interventions may be most effective.
 
