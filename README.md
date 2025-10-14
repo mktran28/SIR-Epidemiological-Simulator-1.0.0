@@ -34,7 +34,7 @@ The walkthrough illustrates how these strategies affect the spread of the diseas
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/epidemic-sir-model.git
+    git clone https://github.com/mktran28/SIR-Epidemiological-Simulator-2.0.0.git
     cd epidemic-sir-model
     ```
 
@@ -45,7 +45,7 @@ The walkthrough illustrates how these strategies affect the spread of the diseas
 
 3. Run the main program:
     ```bash
-    python final_project_main_program.py
+    python main.py
     ```
 
 ## License
