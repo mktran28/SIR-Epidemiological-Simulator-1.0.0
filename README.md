@@ -15,7 +15,7 @@ This project simulates the spread of an epidemic using the Susceptible – Infec
 **Interactive Interface**: The program includes a graphical user interface (GUI) to input parameters and display results.
 
 ## Walkthrough
-For a demonstration of the program's functionality, watch the walkthrough video: [walkthrough.mp4](https://drive.google.com/file/d/16Z7kz-AlR71aEozhDqr3ePshJeN61CEY/view?usp=drive_link)
+For a demonstration of the program's functionality, watch the walkthrough video: [walkthrough.mp4](https://drive.google.com/file/d/1r5y9Sr5Y3CQkJZHfhDmnZnzl3HWlmt2F/view?usp=sharing)
 
 In the walkthrough, the user tests a population of 100,000 people with a contact rate of 0.3 and a recovery rate of 0.1. After simulating the epidemic for 150 days, the user tests different strategies:
 
