@@ -34,7 +34,7 @@ The walkthrough illustrates how these strategies affect the spread of the diseas
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/mktran28/SIR-Epidemiological-Simulator-2.0.0.git
+    git clone https://github.com/mktran28/SIR-Epidemiological-Simulator-1.0.0.git
     cd epidemic-sir-model
     ```
 
